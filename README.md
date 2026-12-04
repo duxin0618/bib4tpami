@@ -45,6 +45,16 @@
 
 ---
 
+## ⚡ One-Click Install via Agensi / 通过 Agensi 一键安装
+
+[![bib4tpami on Agensi](https://img.shields.io/badge/Agensi-bib4tpami%3A%20Academic%20Reference%20%26%20IEEE%20BibTeX%20Formatter-1f6feb?style=for-the-badge)](https://www.agensi.io/r/DUXIN5718?to=/skills/bib4tpami-academic-reference-ieee-bibtex-formatter&utm_source=github)
+
+Prefer a ready-to-use, maintained package that installs directly into **Claude Code, Cursor, Windsurf, or GitHub Copilot** with zero manual configuration? Get **[bib4tpami on Agensi](https://www.agensi.io/r/DUXIN5718?to=/skills/bib4tpami-academic-reference-ieee-bibtex-formatter&utm_source=github)** ($2 one-time) for instant setup—it automates PDF/Word extraction, DBLP & IEEE Xplore metadata verification, and IEEE TPAMI venue abbreviations out of the box, while directly supporting ongoing maintenance of this open-source project.
+
+希望免去手动配置，直接一键安装到 **Claude Code、Cursor、Windsurf 或 GitHub Copilot** 中开箱即用？欢迎通过 **[Agensi 获取 bib4tpami 完整技能包](https://www.agensi.io/r/DUXIN5718?to=/skills/bib4tpami-academic-reference-ieee-bibtex-formatter&utm_source=github)**（$2 一次性买断），内置 PDF/Word 参考文献提取、DBLP 与 IEEE Xplore 官方元数据核验及 IEEE TPAMI 期刊会议标准缩写规则，您的支持也将直接用于本开源项目的持续维护与规则库更新。
+
+---
+
 ## 快速开始
 
 先拿到仓库：
